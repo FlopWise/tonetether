@@ -153,7 +153,7 @@ def main() -> None:
     author = " and ".join(f"{a['given-names']} {a['family-names']}" for a in cff["authors"])
     key = "li2026tonetether"
     bib = (f"@misc{{{key},\n  title  = {{{cff['title']}}},\n  author = {{Li, Runguo}},\n"
-           f"  year   = {{{cff['year']}}},\n  note   = {{Preprint}}\n}}")
+           f"  year   = {{{cff['year']}}},\n  note   = {{Manuscript}}\n}}")
     cite = {"title": cff["title"], "authors": author, "year": cff["year"], "bibtex": bib}
 
     emit("results.js", "RESULTS", results, "results/*.json", sha)

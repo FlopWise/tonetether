@@ -7,7 +7,6 @@ authors:
     given-names: Runguo
     affiliation: "University of Illinois Urbana-Champaign"
 year: 2026
-status: preprint
-# arXiv identifier and DOI: to be added when the preprint is public
+# arXiv identifier and DOI: to be added when the paper is public
 url: "https://github.com/FlopWise/tonetether"
 license: Apache-2.0

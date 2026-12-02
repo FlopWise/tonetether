@@ -1,6 +1,6 @@
 # ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation
 
-Code for the paper *ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation* (Runguo Li, University of Illinois Urbana-Champaign). The paper is a preprint; the arXiv link will be added here. It contains:
+Code for the paper *ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation* (Runguo Li, University of Illinois Urbana-Champaign). The paper is not yet public; the arXiv link will be added here when it is. It contains:
 
 - a unified KV-cache engine for few-step autoregressive video diffusion models. It covers the rolling cache, attention sinks, block-relative RoPE, GRAB / TetherCache, FreqForcing, the Kalman tether and ToneTether, and reproduces Self-Forcing and TetherCache bit-exactly;
 - the calibration of ToneTether: drift and content statistics, the content rate and the tone readout;
