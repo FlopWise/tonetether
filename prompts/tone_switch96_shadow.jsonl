@@ -1,0 +1,288 @@
+{"id": 0, "noise_id": 0, "script": 0, "seg": 0, "segments": ["A wide shot of a modern city skyline with glass towers beside a river, at bright midday under a clear blue sky."]}
+{"id": 1, "noise_id": 0, "script": 0, "seg": 1, "segments": ["A wide shot of a modern city skyline with glass towers beside a river, at sunset, the sky and glass facades glowing deep orange."]}
+{"id": 2, "noise_id": 0, "script": 0, "seg": 2, "segments": ["A wide shot of a modern city skyline with glass towers beside a river, at night, the sky black and the towers lit by small yellow windows."]}
+{"id": 3, "noise_id": 1, "script": 1, "seg": 0, "segments": ["A sandy beach with gentle waves and a lone palm tree, static camera, at noon in harsh white sunlight."]}
+{"id": 4, "noise_id": 1, "script": 1, "seg": 1, "segments": ["A sandy beach with gentle waves and a lone palm tree, static camera, at golden sunset, everything bathed in warm orange light."]}
+{"id": 5, "noise_id": 1, "script": 1, "seg": 2, "segments": ["A sandy beach with gentle waves and a lone palm tree, static camera, at dusk after sunset, dark blue sky and dark sea."]}
+{"id": 6, "noise_id": 2, "script": 2, "seg": 0, "segments": ["A cozy living room with a sofa, a bookshelf and a large window, static shot, in bright daylight streaming through the window."]}
+{"id": 7, "noise_id": 2, "script": 2, "seg": 1, "segments": ["A cozy living room with a sofa, a bookshelf and a large window, static shot, in the evening, lit only by a warm orange table lamp."]}
+{"id": 8, "noise_id": 2, "script": 2, "seg": 2, "segments": ["A cozy living room with a sofa, a bookshelf and a large window, static shot, late at night with all lights off, dim blue moonlight through the window."]}
+{"id": 9, "noise_id": 3, "script": 3, "seg": 0, "segments": ["A forest path lined with tall trees, slow forward tracking shot, in summer, lush bright green leaves."]}
+{"id": 10, "noise_id": 3, "script": 3, "seg": 1, "segments": ["A forest path lined with tall trees, slow forward tracking shot, in autumn, the leaves vivid orange and red."]}
+{"id": 11, "noise_id": 3, "script": 3, "seg": 2, "segments": ["A forest path lined with tall trees, slow forward tracking shot, in winter, the trees bare and the ground covered in white snow."]}
+{"id": 12, "noise_id": 4, "script": 4, "seg": 0, "segments": ["A calm mountain lake surrounded by pine trees, on a bright sunny morning with a clear sky."]}
+{"id": 13, "noise_id": 4, "script": 4, "seg": 1, "segments": ["A calm mountain lake surrounded by pine trees, under dark grey storm clouds, the colors muted."]}
+{"id": 14, "noise_id": 4, "script": 4, "seg": 2, "segments": ["A calm mountain lake surrounded by pine trees, at night, the lake black under a starry sky."]}
+{"id": 15, "noise_id": 5, "script": 5, "seg": 0, "segments": ["A small cafe interior with wooden tables and plants, static medium shot, in bright daylight."]}
+{"id": 16, "noise_id": 5, "script": 5, "seg": 1, "segments": ["A small cafe interior with wooden tables and plants, static medium shot, in the evening, lit by warm candles on every table."]}
+{"id": 17, "noise_id": 5, "script": 5, "seg": 2, "segments": ["A small cafe interior with wooden tables and plants, static medium shot, after closing, almost completely dark."]}
+{"id": 18, "noise_id": 6, "script": 6, "seg": 0, "segments": ["Rolling sand dunes in a desert, slow pan, at midday, pale yellow sand under a white sky."]}
+{"id": 19, "noise_id": 6, "script": 6, "seg": 1, "segments": ["Rolling sand dunes in a desert, slow pan, at sunset, the dunes glowing deep red."]}
+{"id": 20, "noise_id": 6, "script": 6, "seg": 2, "segments": ["Rolling sand dunes in a desert, slow pan, at night, dark dunes under a starry sky."]}
+{"id": 21, "noise_id": 7, "script": 7, "seg": 0, "segments": ["A snowy mountain village with wooden houses, in bright white daylight."]}
+{"id": 22, "noise_id": 7, "script": 7, "seg": 1, "segments": ["A snowy mountain village with wooden houses, at blue hour, everything tinted deep blue."]}
+{"id": 23, "noise_id": 7, "script": 7, "seg": 2, "segments": ["A snowy mountain village with wooden houses, at night, dark streets with warm yellow lit windows."]}
+{"id": 24, "noise_id": 8, "script": 8, "seg": 0, "segments": ["A coral reef with tropical fish, underwater shot, in shallow bright turquoise water full of sunlight."]}
+{"id": 25, "noise_id": 8, "script": 8, "seg": 1, "segments": ["A coral reef with tropical fish, underwater shot, deeper down in dim dark blue water."]}
+{"id": 26, "noise_id": 8, "script": 8, "seg": 2, "segments": ["A coral reef with tropical fish, underwater shot, in the deep sea, almost black, lit only by a diver's flashlight."]}
+{"id": 27, "noise_id": 9, "script": 9, "seg": 0, "segments": ["A theater stage with a single dancer, wide shot, under bright white stage lights."]}
+{"id": 28, "noise_id": 9, "script": 9, "seg": 1, "segments": ["A theater stage with a single dancer, wide shot, under a deep red spotlight."]}
+{"id": 29, "noise_id": 9, "script": 9, "seg": 2, "segments": ["A theater stage with a single dancer, wide shot, in near darkness with a single faint blue spotlight."]}
+{"id": 30, "noise_id": 10, "script": 10, "seg": 0, "segments": ["A home kitchen with a wooden table and a fruit bowl, static shot, in bright morning sunlight."]}
+{"id": 31, "noise_id": 10, "script": 10, "seg": 1, "segments": ["A home kitchen with a wooden table and a fruit bowl, static shot, during a power outage, dark and grey."]}
+{"id": 32, "noise_id": 10, "script": 10, "seg": 2, "segments": ["A home kitchen with a wooden table and a fruit bowl, static shot, lit by several warm candles on the table."]}
+{"id": 33, "noise_id": 11, "script": 11, "seg": 0, "segments": ["A wheat field with a single oak tree, static wide shot, at noon under a pale bright sky."]}
+{"id": 34, "noise_id": 11, "script": 11, "seg": 1, "segments": ["A wheat field with a single oak tree, static wide shot, at golden hour, the wheat glowing warm gold."]}
+{"id": 35, "noise_id": 11, "script": 11, "seg": 2, "segments": ["A wheat field with a single oak tree, static wide shot, at twilight, the sky deep purple and the field dark."]}
+{"id": 36, "noise_id": 12, "script": 12, "seg": 0, "segments": ["A fishing harbor with small boats, on a foggy grey morning, colors washed out."]}
+{"id": 37, "noise_id": 12, "script": 12, "seg": 1, "segments": ["A fishing harbor with small boats, on a clear sunny afternoon with vivid blue water and colorful boats."]}
+{"id": 38, "noise_id": 12, "script": 12, "seg": 2, "segments": ["A fishing harbor with small boats, at night, dark water reflecting a few harbor lights."]}
+{"id": 39, "noise_id": 13, "script": 13, "seg": 0, "segments": ["An open-plan office with desks and computers, static shot, under bright white fluorescent light."]}
+{"id": 40, "noise_id": 13, "script": 13, "seg": 1, "segments": ["An open-plan office with desks and computers, static shot, in the dim evening with the ceiling lights off."]}
+{"id": 41, "noise_id": 13, "script": 13, "seg": 2, "segments": ["An open-plan office with desks and computers, static shot, late at night in darkness, faces lit only by the blue glow of monitors."]}
+{"id": 42, "noise_id": 14, "script": 14, "seg": 0, "segments": ["A flower garden with a stone path, in early spring, pale green shoots."]}
+{"id": 43, "noise_id": 14, "script": 14, "seg": 1, "segments": ["A flower garden with a stone path, in summer, saturated bright flowers of every color."]}
+{"id": 44, "noise_id": 14, "script": 14, "seg": 2, "segments": ["A flower garden with a stone path, in late autumn, brown and orange withered plants."]}
+{"id": 45, "noise_id": 15, "script": 15, "seg": 0, "segments": ["A city street with shops and pedestrians, static shot, on a sunny day."]}
+{"id": 46, "noise_id": 15, "script": 15, "seg": 1, "segments": ["A city street with shops and pedestrians, static shot, in heavy rain under a grey sky, colors muted."]}
+{"id": 47, "noise_id": 15, "script": 15, "seg": 2, "segments": ["A city street with shops and pedestrians, static shot, at night, wet pavement reflecting pink and blue neon signs."]}
+{"id": 48, "noise_id": 16, "script": 16, "seg": 0, "segments": ["A bedroom with a bed and a window, static shot, in soft morning light."]}
+{"id": 49, "noise_id": 16, "script": 16, "seg": 1, "segments": ["A bedroom with a bed and a window, static shot, in bright afternoon sunlight."]}
+{"id": 50, "noise_id": 16, "script": 16, "seg": 2, "segments": ["A bedroom with a bed and a window, static shot, at night, lit only by a small warm bedside lamp."]}
+{"id": 51, "noise_id": 17, "script": 17, "seg": 0, "segments": ["A lighthouse on a rocky cliff above the sea, on a bright clear day."]}
+{"id": 52, "noise_id": 17, "script": 17, "seg": 1, "segments": ["A lighthouse on a rocky cliff above the sea, under a dark grey stormy sky with crashing waves."]}
+{"id": 53, "noise_id": 17, "script": 17, "seg": 2, "segments": ["A lighthouse on a rocky cliff above the sea, at night, its beam sweeping through the darkness."]}
+{"id": 54, "noise_id": 18, "script": 18, "seg": 0, "segments": ["A campsite in a pine forest with a tent, at dusk in cold blue light."]}
+{"id": 55, "noise_id": 18, "script": 18, "seg": 1, "segments": ["A campsite in a pine forest with a tent, with a bright orange campfire burning in front of the tent."]}
+{"id": 56, "noise_id": 18, "script": 18, "seg": 2, "segments": ["A campsite in a pine forest with a tent, late at night, only dim red embers glowing."]}
+{"id": 57, "noise_id": 19, "script": 19, "seg": 0, "segments": ["A market square with stalls and a fountain, at noon in bright sunlight."]}
+{"id": 58, "noise_id": 19, "script": 19, "seg": 1, "segments": ["A market square with stalls and a fountain, in the evening lit by warm paper lanterns."]}
+{"id": 59, "noise_id": 19, "script": 19, "seg": 2, "segments": ["A market square with stalls and a fountain, at night after the market has closed, dark and empty."]}
+{"id": 60, "noise_id": 20, "script": 20, "seg": 0, "segments": ["A ski slope with skiers coming down, at bright white noon."]}
+{"id": 61, "noise_id": 20, "script": 20, "seg": 1, "segments": ["A ski slope with skiers coming down, at sunset, the snow glowing pink."]}
+{"id": 62, "noise_id": 20, "script": 20, "seg": 2, "segments": ["A ski slope with skiers coming down, at night, dark slopes under floodlights."]}
+{"id": 63, "noise_id": 21, "script": 21, "seg": 0, "segments": ["A large aquarium tank with jellyfish, static shot, under bright white lights."]}
+{"id": 64, "noise_id": 21, "script": 21, "seg": 1, "segments": ["A large aquarium tank with jellyfish, static shot, under deep blue lights."]}
+{"id": 65, "noise_id": 21, "script": 21, "seg": 2, "segments": ["A large aquarium tank with jellyfish, static shot, with the lights switched off, almost black."]}
+{"id": 66, "noise_id": 22, "script": 22, "seg": 0, "segments": ["A volcano seen from a distance, on a grey day with white smoke."]}
+{"id": 67, "noise_id": 22, "script": 22, "seg": 1, "segments": ["A volcano seen from a distance, erupting, the sky lit bright orange by lava."]}
+{"id": 68, "noise_id": 22, "script": 22, "seg": 2, "segments": ["A volcano seen from a distance, at night, glowing red lava against a black sky."]}
+{"id": 69, "noise_id": 23, "script": 23, "seg": 0, "segments": ["Rows of plants inside a glass greenhouse, on a sunny day, bright green leaves."]}
+{"id": 70, "noise_id": 23, "script": 23, "seg": 1, "segments": ["Rows of plants inside a glass greenhouse, on an overcast day, dim and grey."]}
+{"id": 71, "noise_id": 23, "script": 23, "seg": 2, "segments": ["Rows of plants inside a glass greenhouse, at night under purple grow lights."]}
+{"id": 72, "noise_id": 24, "script": 24, "seg": 0, "segments": ["A stone bridge over a river in an old town, in the daytime."]}
+{"id": 73, "noise_id": 24, "script": 24, "seg": 1, "segments": ["A stone bridge over a river in an old town, at sunset, the river reflecting an orange sky."]}
+{"id": 74, "noise_id": 24, "script": 24, "seg": 2, "segments": ["A stone bridge over a river in an old town, at night, street lamps reflecting on black water."]}
+{"id": 75, "noise_id": 25, "script": 25, "seg": 0, "segments": ["A quiet library reading room with long tables, in bright daylight from tall windows."]}
+{"id": 76, "noise_id": 25, "script": 25, "seg": 1, "segments": ["A quiet library reading room with long tables, in the evening under warm green desk lamps."]}
+{"id": 77, "noise_id": 25, "script": 25, "seg": 2, "segments": ["A quiet library reading room with long tables, after closing, dark with faint moonlight."]}
+{"id": 78, "noise_id": 26, "script": 26, "seg": 0, "segments": ["A dense pine forest, static wide shot, on a sunny day with strong green colors."]}
+{"id": 79, "noise_id": 26, "script": 26, "seg": 1, "segments": ["A dense pine forest, static wide shot, in thick white fog, colors pale and washed out."]}
+{"id": 80, "noise_id": 26, "script": 26, "seg": 2, "segments": ["A dense pine forest, static wide shot, at night, nearly black."]}
+{"id": 81, "noise_id": 27, "script": 27, "seg": 0, "segments": ["A rooftop terrace with plants and chairs, in the afternoon under a blue sky."]}
+{"id": 82, "noise_id": 27, "script": 27, "seg": 1, "segments": ["A rooftop terrace with plants and chairs, at sunset under a pink and orange sky."]}
+{"id": 83, "noise_id": 27, "script": 27, "seg": 2, "segments": ["A rooftop terrace with plants and chairs, at night lit by strings of warm fairy lights."]}
+{"id": 84, "noise_id": 28, "script": 28, "seg": 0, "segments": ["A pond in a Japanese garden with paper lanterns, in the daytime."]}
+{"id": 85, "noise_id": 28, "script": 28, "seg": 1, "segments": ["A pond in a Japanese garden with paper lanterns, at dusk in fading blue light."]}
+{"id": 86, "noise_id": 28, "script": 28, "seg": 2, "segments": ["A pond in a Japanese garden with paper lanterns, at night with the lanterns glowing red and orange."]}
+{"id": 87, "noise_id": 29, "script": 29, "seg": 0, "segments": ["An outdoor swimming pool, at noon, bright turquoise water."]}
+{"id": 88, "noise_id": 29, "script": 29, "seg": 1, "segments": ["An outdoor swimming pool, at sunset, the water reflecting orange light."]}
+{"id": 89, "noise_id": 29, "script": 29, "seg": 2, "segments": ["An outdoor swimming pool, at night, dark surroundings with the pool lit by underwater lights."]}
+{"id": 90, "noise_id": 30, "script": 30, "seg": 0, "segments": ["An old farmhouse in a meadow, on a bright summer day."]}
+{"id": 91, "noise_id": 30, "script": 30, "seg": 1, "segments": ["An old farmhouse in a meadow, during a dark thunderstorm with heavy rain."]}
+{"id": 92, "noise_id": 30, "script": 30, "seg": 2, "segments": ["An old farmhouse in a meadow, in the clear evening afterwards, bathed in golden light."]}
+{"id": 93, "noise_id": 31, "script": 31, "seg": 0, "segments": ["The inside of an ice cave, glowing bright blue in daylight."]}
+{"id": 94, "noise_id": 31, "script": 31, "seg": 1, "segments": ["The inside of an ice cave, deeper inside, much darker blue."]}
+{"id": 95, "noise_id": 31, "script": 31, "seg": 2, "segments": ["The inside of an ice cave, lit only by an orange torch held by an explorer."]}
+{"id": 96, "noise_id": 32, "script": 32, "seg": 0, "segments": ["A wooden pier stretching into a calm sea, static wide shot, before dawn in near darkness under a deep blue sky."]}
+{"id": 97, "noise_id": 32, "script": 32, "seg": 1, "segments": ["A wooden pier stretching into a calm sea, static wide shot, at sunrise, the sky and water glowing orange."]}
+{"id": 98, "noise_id": 32, "script": 32, "seg": 2, "segments": ["A wooden pier stretching into a calm sea, static wide shot, in full bright morning daylight under a pale blue sky."]}
+{"id": 99, "noise_id": 33, "script": 33, "seg": 0, "segments": ["A suburban street with houses and parked cars, static shot, at night under dim orange street lamps."]}
+{"id": 100, "noise_id": 33, "script": 33, "seg": 1, "segments": ["A suburban street with houses and parked cars, static shot, at dawn in cold grey-blue light."]}
+{"id": 101, "noise_id": 33, "script": 33, "seg": 2, "segments": ["A suburban street with houses and parked cars, static shot, on a bright sunny morning."]}
+{"id": 102, "noise_id": 34, "script": 34, "seg": 0, "segments": ["An empty warehouse with concrete floors and high windows, static shot, almost completely dark."]}
+{"id": 103, "noise_id": 34, "script": 34, "seg": 1, "segments": ["An empty warehouse with concrete floors and high windows, static shot, with all the ceiling lights switched on, bright white."]}
+{"id": 104, "noise_id": 34, "script": 34, "seg": 2, "segments": ["An empty warehouse with concrete floors and high windows, static shot, lit only by dim green emergency lights."]}
+{"id": 105, "noise_id": 35, "script": 35, "seg": 0, "segments": ["A glacier with ice cliffs above dark water, wide shot, under a heavy grey overcast sky, colors washed out."]}
+{"id": 106, "noise_id": 35, "script": 35, "seg": 1, "segments": ["A glacier with ice cliffs above dark water, wide shot, in brilliant sunshine, the ice vivid blue and white."]}
+{"id": 107, "noise_id": 35, "script": 35, "seg": 2, "segments": ["A glacier with ice cliffs above dark water, wide shot, at sunset, the ice glowing pink and orange."]}
+{"id": 108, "noise_id": 36, "script": 36, "seg": 0, "segments": ["A mountain road winding through green hills, aerial shot, in bright midday sun."]}
+{"id": 109, "noise_id": 36, "script": 36, "seg": 1, "segments": ["A mountain road winding through green hills, aerial shot, in thick white fog."]}
+{"id": 110, "noise_id": 36, "script": 36, "seg": 2, "segments": ["A mountain road winding through green hills, aerial shot, at night, only car headlights visible."]}
+{"id": 111, "noise_id": 37, "script": 37, "seg": 0, "segments": ["A city park with a pond and benches, static shot, in spring with fresh green grass and leaves."]}
+{"id": 112, "noise_id": 37, "script": 37, "seg": 1, "segments": ["A city park with a pond and benches, static shot, in autumn, the trees bright orange and red."]}
+{"id": 113, "noise_id": 37, "script": 37, "seg": 2, "segments": ["A city park with a pond and benches, static shot, in winter, covered in white snow under a grey sky."]}
+{"id": 114, "noise_id": 38, "script": 38, "seg": 0, "segments": ["A rocky desert canyon, slow pan, at night under a full moon, everything dark silver-blue."]}
+{"id": 115, "noise_id": 38, "script": 38, "seg": 1, "segments": ["A rocky desert canyon, slow pan, at dawn, the rocks turning pink."]}
+{"id": 116, "noise_id": 38, "script": 38, "seg": 2, "segments": ["A rocky desert canyon, slow pan, at noon in harsh bright sunlight."]}
+{"id": 117, "noise_id": 39, "script": 39, "seg": 0, "segments": ["A train station platform with a waiting train, static shot, at midday in bright daylight."]}
+{"id": 118, "noise_id": 39, "script": 39, "seg": 1, "segments": ["A train station platform with a waiting train, static shot, in the evening under cold blue-white lights."]}
+{"id": 119, "noise_id": 39, "script": 39, "seg": 2, "segments": ["A train station platform with a waiting train, static shot, late at night, mostly dark with a few dim lamps."]}
+{"id": 120, "noise_id": 40, "script": 40, "seg": 0, "segments": ["A field of sunflowers, static wide shot, under bright midday sun, vivid yellow."]}
+{"id": 121, "noise_id": 40, "script": 40, "seg": 1, "segments": ["A field of sunflowers, static wide shot, under a dark stormy sky, colors dull."]}
+{"id": 122, "noise_id": 40, "script": 40, "seg": 2, "segments": ["A field of sunflowers, static wide shot, after the storm with the sun breaking through, colors vivid again."]}
+{"id": 123, "noise_id": 41, "script": 41, "seg": 0, "segments": ["A river flowing through a rainforest, static shot, in bright sunlight, deep green foliage."]}
+{"id": 124, "noise_id": 41, "script": 41, "seg": 1, "segments": ["A river flowing through a rainforest, static shot, in heavy grey rain, everything dim."]}
+{"id": 125, "noise_id": 41, "script": 41, "seg": 2, "segments": ["A river flowing through a rainforest, static shot, at night, lit only by glowing blue mushrooms along the bank."]}
+{"id": 126, "noise_id": 42, "script": 42, "seg": 0, "segments": ["A medieval castle on a hill, in the bright afternoon under a blue sky."]}
+{"id": 127, "noise_id": 42, "script": 42, "seg": 1, "segments": ["A medieval castle on a hill, at sunset, the stone walls glowing orange."]}
+{"id": 128, "noise_id": 42, "script": 42, "seg": 2, "segments": ["A medieval castle on a hill, at night, a dark silhouette against the sky."]}
+{"id": 129, "noise_id": 43, "script": 43, "seg": 0, "segments": ["A recording studio with a mixing desk, static shot, with all lights on, bright white."]}
+{"id": 130, "noise_id": 43, "script": 43, "seg": 1, "segments": ["A recording studio with a mixing desk, static shot, lit only by red lamps."]}
+{"id": 131, "noise_id": 43, "script": 43, "seg": 2, "segments": ["A recording studio with a mixing desk, static shot, lit only by blue lamps."]}
+{"id": 132, "noise_id": 44, "script": 44, "seg": 0, "segments": ["A modern kitchen with white cabinets, static shot, at night with the lights off, dark."]}
+{"id": 133, "noise_id": 44, "script": 44, "seg": 1, "segments": ["A modern kitchen with white cabinets, static shot, with the lights switched on, bright and white."]}
+{"id": 134, "noise_id": 44, "script": 44, "seg": 2, "segments": ["A modern kitchen with white cabinets, static shot, in warm golden late-afternoon sunlight through the window."]}
+{"id": 135, "noise_id": 45, "script": 45, "seg": 0, "segments": ["A frozen lake with ice skaters, on a bright sunny winter day."]}
+{"id": 136, "noise_id": 45, "script": 45, "seg": 1, "segments": ["A frozen lake with ice skaters, at dusk in deep blue light."]}
+{"id": 137, "noise_id": 45, "script": 45, "seg": 2, "segments": ["A frozen lake with ice skaters, at night lit by warm orange floodlights."]}
+{"id": 138, "noise_id": 46, "script": 46, "seg": 0, "segments": ["A vineyard with rows of grapevines on a hillside, in summer, lush green leaves under a blue sky."]}
+{"id": 139, "noise_id": 46, "script": 46, "seg": 1, "segments": ["A vineyard with rows of grapevines on a hillside, in autumn, the leaves turned red and gold."]}
+{"id": 140, "noise_id": 46, "script": 46, "seg": 2, "segments": ["A vineyard with rows of grapevines on a hillside, at dusk, the hills dark purple."]}
+{"id": 141, "noise_id": 47, "script": 47, "seg": 0, "segments": ["An empty highway through flat farmland, at noon under a bright white sky."]}
+{"id": 142, "noise_id": 47, "script": 47, "seg": 1, "segments": ["An empty highway through flat farmland, at sunset under a deep orange sky."]}
+{"id": 143, "noise_id": 47, "script": 47, "seg": 2, "segments": ["An empty highway through flat farmland, at night, black except for the road markings."]}
+{"id": 144, "noise_id": 48, "script": 48, "seg": 0, "segments": ["A church interior with stained-glass windows and wooden pews, static shot, in dim grey morning light."]}
+{"id": 145, "noise_id": 48, "script": 48, "seg": 1, "segments": ["A church interior with stained-glass windows and wooden pews, static shot, with bright sunlight streaming through the windows, colorful light everywhere."]}
+{"id": 146, "noise_id": 48, "script": 48, "seg": 2, "segments": ["A church interior with stained-glass windows and wooden pews, static shot, at night lit by a few candles."]}
+{"id": 147, "noise_id": 49, "script": 49, "seg": 0, "segments": ["A bamboo forest, slow forward tracking shot, in bright daylight, vivid green."]}
+{"id": 148, "noise_id": 49, "script": 49, "seg": 1, "segments": ["A bamboo forest, slow forward tracking shot, in thick grey mist, colors faded."]}
+{"id": 149, "noise_id": 49, "script": 49, "seg": 2, "segments": ["A bamboo forest, slow forward tracking shot, at night, nearly black."]}
+{"id": 150, "noise_id": 50, "script": 50, "seg": 0, "segments": ["A city skyline across a harbor, at night, dark with lit windows."]}
+{"id": 151, "noise_id": 50, "script": 50, "seg": 1, "segments": ["A city skyline across a harbor, at dawn under a pale pink sky."]}
+{"id": 152, "noise_id": 50, "script": 50, "seg": 2, "segments": ["A city skyline across a harbor, at bright midday under a clear blue sky."]}
+{"id": 153, "noise_id": 51, "script": 51, "seg": 0, "segments": ["A sheep pasture with stone walls, static wide shot, on a bright sunny day with green grass."]}
+{"id": 154, "noise_id": 51, "script": 51, "seg": 1, "segments": ["A sheep pasture with stone walls, static wide shot, under a heavy grey overcast sky."]}
+{"id": 155, "noise_id": 51, "script": 51, "seg": 2, "segments": ["A sheep pasture with stone walls, static wide shot, at golden hour, everything glowing warm yellow."]}
+{"id": 156, "noise_id": 52, "script": 52, "seg": 0, "segments": ["An underground parking garage, static shot, under bright white ceiling lights."]}
+{"id": 157, "noise_id": 52, "script": 52, "seg": 1, "segments": ["An underground parking garage, static shot, under dim green-tinted lights."]}
+{"id": 158, "noise_id": 52, "script": 52, "seg": 2, "segments": ["An underground parking garage, static shot, in a power cut, almost completely dark."]}
+{"id": 159, "noise_id": 53, "script": 53, "seg": 0, "segments": ["A tropical island with palm trees seen from the sea, under a grey stormy sky."]}
+{"id": 160, "noise_id": 53, "script": 53, "seg": 1, "segments": ["A tropical island with palm trees seen from the sea, in bright sunshine with turquoise water."]}
+{"id": 161, "noise_id": 53, "script": 53, "seg": 2, "segments": ["A tropical island with palm trees seen from the sea, at sunset under a red and orange sky."]}
+{"id": 162, "noise_id": 54, "script": 54, "seg": 0, "segments": ["A small boat on a quiet river, at midday in bright light."]}
+{"id": 163, "noise_id": 54, "script": 54, "seg": 1, "segments": ["A small boat on a quiet river, in the blue hour after sunset."]}
+{"id": 164, "noise_id": 54, "script": 54, "seg": 2, "segments": ["A small boat on a quiet river, at sunrise, the river covered in golden light."]}
+{"id": 165, "noise_id": 55, "script": 55, "seg": 0, "segments": ["An arcade hall with game machines, static shot, with all the overhead lights on, bright and white."]}
+{"id": 166, "noise_id": 55, "script": 55, "seg": 1, "segments": ["An arcade hall with game machines, static shot, with the overhead lights off, lit by pink and purple neon."]}
+{"id": 167, "noise_id": 55, "script": 55, "seg": 2, "segments": ["An arcade hall with game machines, static shot, lit only by green neon signs."]}
+{"id": 168, "noise_id": 56, "script": 56, "seg": 0, "segments": ["A row of colorful houses along a canal, on a bright sunny day, vivid colors."]}
+{"id": 169, "noise_id": 56, "script": 56, "seg": 1, "segments": ["A row of colorful houses along a canal, on a foggy grey morning, colors washed out."]}
+{"id": 170, "noise_id": 56, "script": 56, "seg": 2, "segments": ["A row of colorful houses along a canal, at night, the canal black with reflections of lamps."]}
+{"id": 171, "noise_id": 57, "script": 57, "seg": 0, "segments": ["A tea plantation on terraced hills, in the early morning in dim blue mist."]}
+{"id": 172, "noise_id": 57, "script": 57, "seg": 1, "segments": ["A tea plantation on terraced hills, in full sunshine, bright green."]}
+{"id": 173, "noise_id": 57, "script": 57, "seg": 2, "segments": ["A tea plantation on terraced hills, at sunset, the hills glowing orange."]}
+{"id": 174, "noise_id": 58, "script": 58, "seg": 0, "segments": ["A hospital corridor, static shot, under bright white lights."]}
+{"id": 175, "noise_id": 58, "script": 58, "seg": 1, "segments": ["A hospital corridor, static shot, at night with only dim blue night lights."]}
+{"id": 176, "noise_id": 58, "script": 58, "seg": 2, "segments": ["A hospital corridor, static shot, in the morning with sunlight from the windows."]}
+{"id": 177, "noise_id": 59, "script": 59, "seg": 0, "segments": ["A coastline with white cliffs, aerial shot, on a clear sunny day."]}
+{"id": 178, "noise_id": 59, "script": 59, "seg": 1, "segments": ["A coastline with white cliffs, aerial shot, at sunset, the cliffs glowing pink."]}
+{"id": 179, "noise_id": 59, "script": 59, "seg": 2, "segments": ["A coastline with white cliffs, aerial shot, at night under a starry sky."]}
+{"id": 180, "noise_id": 60, "script": 60, "seg": 0, "segments": ["A workshop with tools on the walls, static shot, in neutral daylight."]}
+{"id": 181, "noise_id": 60, "script": 60, "seg": 1, "segments": ["A workshop with tools on the walls, static shot, lit by a single cold blue-white work lamp."]}
+{"id": 182, "noise_id": 60, "script": 60, "seg": 2, "segments": ["A workshop with tools on the walls, static shot, lit by the warm orange glow of a wood stove."]}
+{"id": 183, "noise_id": 61, "script": 61, "seg": 0, "segments": ["A hot air balloon over a valley, before sunrise in dim blue light."]}
+{"id": 184, "noise_id": 61, "script": 61, "seg": 1, "segments": ["A hot air balloon over a valley, at sunrise, the valley lit warm orange."]}
+{"id": 185, "noise_id": 61, "script": 61, "seg": 2, "segments": ["A hot air balloon over a valley, in full bright daylight."]}
+{"id": 186, "noise_id": 62, "script": 62, "seg": 0, "segments": ["A busy night market street, static shot, at night under red lanterns."]}
+{"id": 187, "noise_id": 62, "script": 62, "seg": 1, "segments": ["A busy night market street, static shot, at night under cold white LED lights."]}
+{"id": 188, "noise_id": 62, "script": 62, "seg": 2, "segments": ["A busy night market street, static shot, in a power cut, dark."]}
+{"id": 189, "noise_id": 63, "script": 63, "seg": 0, "segments": ["An alpine meadow with wildflowers and a mountain behind, on a bright summer day."]}
+{"id": 190, "noise_id": 63, "script": 63, "seg": 1, "segments": ["An alpine meadow with wildflowers and a mountain behind, under dark grey clouds before a storm."]}
+{"id": 191, "noise_id": 63, "script": 63, "seg": 2, "segments": ["An alpine meadow with wildflowers and a mountain behind, after the storm in bright sunlight."]}
+{"id": 192, "noise_id": 64, "script": 64, "seg": 0, "segments": ["A science lab with benches and glassware, static shot, under bright white lights."]}
+{"id": 193, "noise_id": 64, "script": 64, "seg": 1, "segments": ["A science lab with benches and glassware, static shot, under ultraviolet lights, everything glowing purple."]}
+{"id": 194, "noise_id": 64, "script": 64, "seg": 2, "segments": ["A science lab with benches and glassware, static shot, with the lights off, dark."]}
+{"id": 195, "noise_id": 65, "script": 65, "seg": 0, "segments": ["A sailboat on the open ocean, wide shot, on a bright sunny day with deep blue water."]}
+{"id": 196, "noise_id": 65, "script": 65, "seg": 1, "segments": ["A sailboat on the open ocean, wide shot, under a grey overcast sky, the sea dull grey."]}
+{"id": 197, "noise_id": 65, "script": 65, "seg": 2, "segments": ["A sailboat on the open ocean, wide shot, at sunset, the sea reflecting gold."]}
+{"id": 198, "noise_id": 66, "script": 66, "seg": 0, "segments": ["A snowy forest with a small cabin, at night in deep blue darkness."]}
+{"id": 199, "noise_id": 66, "script": 66, "seg": 1, "segments": ["A snowy forest with a small cabin, at sunrise, the snow glowing pink."]}
+{"id": 200, "noise_id": 66, "script": 66, "seg": 2, "segments": ["A snowy forest with a small cabin, at bright midday, the snow brilliant white."]}
+{"id": 201, "noise_id": 67, "script": 67, "seg": 0, "segments": ["A basketball court in a park, static shot, at noon in bright sunshine."]}
+{"id": 202, "noise_id": 67, "script": 67, "seg": 1, "segments": ["A basketball court in a park, static shot, at dusk in dim purple light."]}
+{"id": 203, "noise_id": 67, "script": 67, "seg": 2, "segments": ["A basketball court in a park, static shot, at night under bright white floodlights."]}
+{"id": 204, "noise_id": 68, "script": 68, "seg": 0, "segments": ["A cathedral square with pigeons, in the early morning in soft grey light."]}
+{"id": 205, "noise_id": 68, "script": 68, "seg": 1, "segments": ["A cathedral square with pigeons, in the afternoon in bright warm sunlight."]}
+{"id": 206, "noise_id": 68, "script": 68, "seg": 2, "segments": ["A cathedral square with pigeons, at night, the cathedral lit by blue floodlights."]}
+{"id": 207, "noise_id": 69, "script": 69, "seg": 0, "segments": ["A cornfield with a scarecrow, in summer, green stalks under a blue sky."]}
+{"id": 208, "noise_id": 69, "script": 69, "seg": 1, "segments": ["A cornfield with a scarecrow, in late autumn, dry brown stalks."]}
+{"id": 209, "noise_id": 69, "script": 69, "seg": 2, "segments": ["A cornfield with a scarecrow, at night under a dark sky."]}
+{"id": 210, "noise_id": 70, "script": 70, "seg": 0, "segments": ["A city intersection with traffic, static high-angle shot, at night, dark streets and headlights."]}
+{"id": 211, "noise_id": 70, "script": 70, "seg": 1, "segments": ["A city intersection with traffic, static high-angle shot, at dawn in cold blue light."]}
+{"id": 212, "noise_id": 70, "script": 70, "seg": 2, "segments": ["A city intersection with traffic, static high-angle shot, at noon in bright sunlight."]}
+{"id": 213, "noise_id": 71, "script": 71, "seg": 0, "segments": ["A tidal pool among rocks on a beach, at noon in bright sun."]}
+{"id": 214, "noise_id": 71, "script": 71, "seg": 1, "segments": ["A tidal pool among rocks on a beach, at sunset in warm orange light."]}
+{"id": 215, "noise_id": 71, "script": 71, "seg": 2, "segments": ["A tidal pool among rocks on a beach, at night under cold blue moonlight."]}
+{"id": 216, "noise_id": 72, "script": 72, "seg": 0, "segments": ["A lavender field with rows of purple flowers, under a bright midday sun, vivid purple rows."]}
+{"id": 217, "noise_id": 72, "script": 72, "seg": 1, "segments": ["A lavender field with rows of purple flowers, in heavy fog, colors almost grey."]}
+{"id": 218, "noise_id": 72, "script": 72, "seg": 2, "segments": ["A lavender field with rows of purple flowers, at golden hour, the field glowing warm."]}
+{"id": 219, "noise_id": 73, "script": 73, "seg": 0, "segments": ["A space station corridor, static shot, under bright white lights."]}
+{"id": 220, "noise_id": 73, "script": 73, "seg": 1, "segments": ["A space station corridor, static shot, under red emergency lights."]}
+{"id": 221, "noise_id": 73, "script": 73, "seg": 2, "segments": ["A space station corridor, static shot, with the lights restored, bright white again."]}
+{"id": 222, "noise_id": 74, "script": 74, "seg": 0, "segments": ["A rice paddy field with mountains behind, at dawn in pale blue mist."]}
+{"id": 223, "noise_id": 74, "script": 74, "seg": 1, "segments": ["A rice paddy field with mountains behind, at noon, bright green under a blue sky."]}
+{"id": 224, "noise_id": 74, "script": 74, "seg": 2, "segments": ["A rice paddy field with mountains behind, at sunset, the water reflecting orange."]}
+{"id": 225, "noise_id": 75, "script": 75, "seg": 0, "segments": ["A downtown alley with brick walls, static shot, on a bright afternoon."]}
+{"id": 226, "noise_id": 75, "script": 75, "seg": 1, "segments": ["A downtown alley with brick walls, static shot, at dusk in deep blue light."]}
+{"id": 227, "noise_id": 75, "script": 75, "seg": 2, "segments": ["A downtown alley with brick walls, static shot, at night lit by a single warm yellow lamp."]}
+{"id": 228, "noise_id": 76, "script": 76, "seg": 0, "segments": ["A waterfall in a jungle, on a grey misty morning, colors muted."]}
+{"id": 229, "noise_id": 76, "script": 76, "seg": 1, "segments": ["A waterfall in a jungle, in bright sunshine, vivid green and white."]}
+{"id": 230, "noise_id": 76, "script": 76, "seg": 2, "segments": ["A waterfall in a jungle, at night, almost black."]}
+{"id": 231, "noise_id": 77, "script": 77, "seg": 0, "segments": ["A row of wind turbines on a ridge, at noon under a white sky."]}
+{"id": 232, "noise_id": 77, "script": 77, "seg": 1, "segments": ["A row of wind turbines on a ridge, at sunset, silhouetted against a red sky."]}
+{"id": 233, "noise_id": 77, "script": 77, "seg": 2, "segments": ["A row of wind turbines on a ridge, at night, only their red warning lights visible."]}
+{"id": 234, "noise_id": 78, "script": 78, "seg": 0, "segments": ["A school classroom with desks and a chalkboard, static shot, in the dark early morning with the lights off."]}
+{"id": 235, "noise_id": 78, "script": 78, "seg": 1, "segments": ["A school classroom with desks and a chalkboard, static shot, with the ceiling lights on, bright and white."]}
+{"id": 236, "noise_id": 78, "script": 78, "seg": 2, "segments": ["A school classroom with desks and a chalkboard, static shot, in the late afternoon in warm golden sunlight."]}
+{"id": 237, "noise_id": 79, "script": 79, "seg": 0, "segments": ["A pumpkin patch on a farm, on a bright autumn afternoon."]}
+{"id": 238, "noise_id": 79, "script": 79, "seg": 1, "segments": ["A pumpkin patch on a farm, at dusk in purple-blue light."]}
+{"id": 239, "noise_id": 79, "script": 79, "seg": 2, "segments": ["A pumpkin patch on a farm, at night lit by glowing orange jack-o'-lanterns."]}
+{"id": 240, "noise_id": 80, "script": 80, "seg": 0, "segments": ["A skyscraper lobby with glass walls, static shot, in bright daylight."]}
+{"id": 241, "noise_id": 80, "script": 80, "seg": 1, "segments": ["A skyscraper lobby with glass walls, static shot, at night lit by cold blue LED strips."]}
+{"id": 242, "noise_id": 80, "script": 80, "seg": 2, "segments": ["A skyscraper lobby with glass walls, static shot, at night lit by warm golden chandeliers."]}
+{"id": 243, "noise_id": 81, "script": 81, "seg": 0, "segments": ["A salt flat stretching to the horizon, at noon, brilliant white under a blue sky."]}
+{"id": 244, "noise_id": 81, "script": 81, "seg": 1, "segments": ["A salt flat stretching to the horizon, at sunset, the ground reflecting pink and orange."]}
+{"id": 245, "noise_id": 81, "script": 81, "seg": 2, "segments": ["A salt flat stretching to the horizon, at night, dark under a starry sky."]}
+{"id": 246, "noise_id": 82, "script": 82, "seg": 0, "segments": ["A dock with fishing boats, in thick grey fog."]}
+{"id": 247, "noise_id": 82, "script": 82, "seg": 1, "segments": ["A dock with fishing boats, on a clear sunny morning with vivid colors."]}
+{"id": 248, "noise_id": 82, "script": 82, "seg": 2, "segments": ["A dock with fishing boats, at dusk in dim blue light."]}
+{"id": 249, "noise_id": 83, "script": 83, "seg": 0, "segments": ["A cave entrance in a sandstone cliff, in bright midday sun."]}
+{"id": 250, "noise_id": 83, "script": 83, "seg": 1, "segments": ["A cave entrance in a sandstone cliff, at dusk in deep orange light."]}
+{"id": 251, "noise_id": 83, "script": 83, "seg": 2, "segments": ["A cave entrance in a sandstone cliff, at night, black."]}
+{"id": 252, "noise_id": 84, "script": 84, "seg": 0, "segments": ["A hilltop with a lone tree, at night under a dark sky."]}
+{"id": 253, "noise_id": 84, "script": 84, "seg": 1, "segments": ["A hilltop with a lone tree, at sunrise, glowing orange."]}
+{"id": 254, "noise_id": 84, "script": 84, "seg": 2, "segments": ["A hilltop with a lone tree, at midday in bright sun."]}
+{"id": 255, "noise_id": 85, "script": 85, "seg": 0, "segments": ["A gym with exercise machines, static shot, under bright white lights."]}
+{"id": 256, "noise_id": 85, "script": 85, "seg": 1, "segments": ["A gym with exercise machines, static shot, with the lights dimmed to a blue glow."]}
+{"id": 257, "noise_id": 85, "script": 85, "seg": 2, "segments": ["A gym with exercise machines, static shot, lit by warm orange sunset light through the windows."]}
+{"id": 258, "noise_id": 86, "script": 86, "seg": 0, "segments": ["A meadow with grazing horses, on a bright summer morning."]}
+{"id": 259, "noise_id": 86, "script": 86, "seg": 1, "segments": ["A meadow with grazing horses, under a dark stormy sky."]}
+{"id": 260, "noise_id": 86, "script": 86, "seg": 2, "segments": ["A meadow with grazing horses, in golden evening light after the storm."]}
+{"id": 261, "noise_id": 87, "script": 87, "seg": 0, "segments": ["A temple courtyard with stone lanterns, in bright daylight."]}
+{"id": 262, "noise_id": 87, "script": 87, "seg": 1, "segments": ["A temple courtyard with stone lanterns, at dusk in blue light."]}
+{"id": 263, "noise_id": 87, "script": 87, "seg": 2, "segments": ["A temple courtyard with stone lanterns, at night with the lanterns glowing warm orange."]}
+{"id": 264, "noise_id": 88, "script": 88, "seg": 0, "segments": ["A coastal road along cliffs, aerial shot, in morning fog, colors washed out."]}
+{"id": 265, "noise_id": 88, "script": 88, "seg": 1, "segments": ["A coastal road along cliffs, aerial shot, in bright afternoon sun, the sea deep blue."]}
+{"id": 266, "noise_id": 88, "script": 88, "seg": 2, "segments": ["A coastal road along cliffs, aerial shot, at sunset under a red sky."]}
+{"id": 267, "noise_id": 89, "script": 89, "seg": 0, "segments": ["A frozen waterfall, on a bright sunny day."]}
+{"id": 268, "noise_id": 89, "script": 89, "seg": 1, "segments": ["A frozen waterfall, in the blue twilight."]}
+{"id": 269, "noise_id": 89, "script": 89, "seg": 2, "segments": ["A frozen waterfall, at night lit by warm orange lights."]}
+{"id": 270, "noise_id": 90, "script": 90, "seg": 0, "segments": ["An urban rooftop with water tanks, at night, dark."]}
+{"id": 271, "noise_id": 90, "script": 90, "seg": 1, "segments": ["An urban rooftop with water tanks, at dawn, the sky turning pink."]}
+{"id": 272, "noise_id": 90, "script": 90, "seg": 2, "segments": ["An urban rooftop with water tanks, at noon in harsh bright sunlight."]}
+{"id": 273, "noise_id": 91, "script": 91, "seg": 0, "segments": ["A birch forest, in summer, green leaves in bright sun."]}
+{"id": 274, "noise_id": 91, "script": 91, "seg": 1, "segments": ["A birch forest, in autumn, golden yellow leaves."]}
+{"id": 275, "noise_id": 91, "script": 91, "seg": 2, "segments": ["A birch forest, in winter twilight, bare trees and blue snow."]}
+{"id": 276, "noise_id": 92, "script": 92, "seg": 0, "segments": ["A bowling alley, static shot, under bright white lights."]}
+{"id": 277, "noise_id": 92, "script": 92, "seg": 1, "segments": ["A bowling alley, static shot, lit only by purple and blue glow lights."]}
+{"id": 278, "noise_id": 92, "script": 92, "seg": 2, "segments": ["A bowling alley, static shot, with the white lights back on."]}
+{"id": 279, "noise_id": 93, "script": 93, "seg": 0, "segments": ["A mountain hut on a ridge, in a white snowstorm, colors washed out."]}
+{"id": 280, "noise_id": 93, "script": 93, "seg": 1, "segments": ["A mountain hut on a ridge, on a clear day under a deep blue sky."]}
+{"id": 281, "noise_id": 93, "script": 93, "seg": 2, "segments": ["A mountain hut on a ridge, at night, its windows glowing in the dark."]}
+{"id": 282, "noise_id": 94, "script": 94, "seg": 0, "segments": ["A riverside promenade with trees, on a bright spring day."]}
+{"id": 283, "noise_id": 94, "script": 94, "seg": 1, "segments": ["A riverside promenade with trees, on a grey rainy afternoon."]}
+{"id": 284, "noise_id": 94, "script": 94, "seg": 2, "segments": ["A riverside promenade with trees, at night, lamps reflecting on the wet ground."]}
+{"id": 285, "noise_id": 95, "script": 95, "seg": 0, "segments": ["An airport runway with a parked plane, at noon in bright sun."]}
+{"id": 286, "noise_id": 95, "script": 95, "seg": 1, "segments": ["An airport runway with a parked plane, at sunset under an orange sky."]}
+{"id": 287, "noise_id": 95, "script": 95, "seg": 2, "segments": ["An airport runway with a parked plane, at night lit by blue runway lights."]}

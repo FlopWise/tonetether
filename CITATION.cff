@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation"
+type: software
+authors:
+  - family-names: Li
+    given-names: Runguo
+    affiliation: "University of Illinois Urbana-Champaign"
+year: 2026
+status: preprint
+# arXiv identifier and DOI: to be added when the preprint is public
+url: "https://github.com/LiRunGuo/tonetether"
+license: Apache-2.0

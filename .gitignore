@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+wan_models/
+runs/
+*.pt
+*.mp4
+site/dist/
+site/home/data/

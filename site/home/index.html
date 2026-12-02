@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToneTether · Lowering drift without freezing</title>
+<meta name="description" content="ToneTether removes only the predicted tone of the drift in the KV cache of autoregressive video models. Training-free, plug-in on TetherCache.">
+<link rel="canonical" href="https://lirunguo.github.io/tonetether/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToneTether">
+<meta property="og:title" content="ToneTether · Lowering drift without freezing">
+<meta property="og:description" content="Training-free correction of colour drift in long autoregressive video generation.">
+<meta property="og:url" content="https://lirunguo.github.io/tonetether/">
+<meta name="theme-color" content="#ffffff">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [
+  { "@type": "SoftwareSourceCode", "@id": "https://lirunguo.github.io/tonetether/#software", "name": "ToneTether",
+    "codeRepository": "https://github.com/LiRunGuo/tonetether", "license": "https://www.apache.org/licenses/LICENSE-2.0",
+    "programmingLanguage": "Python" },
+  { "@type": "ScholarlyArticle", "headline": "ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation",
+    "author": [{ "@type": "Person", "name": "Runguo Li" }], "datePublished": "2026" }
+] }
+</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script src="data/results.js"></script>
+<script src="data/facts.js"></script>
+<script src="data/cite.js"></script>
+<script src="content.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__in">
+    <a class="lockup" href="#top"><span>ToneTether</span></a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#method">Method</a><a href="#start">Start</a><a href="#results">Results</a><a href="#cite">Cite</a>
+    </nav>
+    <a class="btn btn--ghost btn--s" id="nav-repo" href="#start">Code</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow" data-in style="--d:0"><span>Preprint</span>Long video generation</p>
+      <h1 class="hero__h" id="hero-h" data-in style="--d:0">Lower drift without freezing the video.</h1>
+      <p class="hero__sub" data-in style="--d:1">Autoregressive video models drift in colour over minutes of video. ToneTether removes only the tone of that drift from the key&ndash;value cache, so the scene keeps moving.</p>
+      <p class="hero__cta" data-in style="--d:2">
+        <a class="btn btn--acc" id="hero-repo" href="#start">Get the code</a>
+        <a class="btn btn--ghost" href="#results">See the results</a>
+      </p>
+      <ol class="pillars" data-in style="--d:3">
+        <li><b><span data-v="pctLow"></span>&ndash;<span data-v="pctHigh"></span>%</b> less colour drift over TetherCache, on two backbones and two horizons</li>
+        <li><b>No loss of motion</b> in dynamic degree, the paired 95% interval contains zero</li>
+        <li><b>Training-free</b> plug-in on the KV cache, about 4 s extra per 240 s video</li>
+      </ol>
+    </div>
+    <figure class="hero__fig" data-in style="--d:2">
+      <img src="media/teaser.webp" width="1600" height="700" alt="Four 240 s Self-Forcing rollouts of the same prompt. FreqForcing repeats nearly the same frame, and TetherCache's sky turns dark after about 120 s. ToneTether keeps the scene and its colours. Right: the trade-off between colour drift and motion for the three corrections.">
+      <figcaption class="note">Figure 1. Left: 240 s rollouts from one prompt, with colour drift &Delta;E and novelty for each video. Right: TetherCache with three corrections added at increasing strength, means over 128 development prompts.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <header class="sh" data-rv>
+      <p class="eyebrow"><span>01</span>Method</p>
+      <h2 class="sh__h" id="method-h">Correct the tone of the drift, not its strength.</h2>
+      <p class="sh__lead">Drift and legitimate change share directions in the cache. ToneTether estimates the drift in whitened cache statistics and removes only its global colour tone.</p>
+    </header>
+    <div class="bento bento--3">
+      <div class="card" data-rv>
+        <p class="cardlabel">1 &middot; Estimate</p>
+        <p>A Kalman filter tracks the drift of the cache&rsquo;s keys and values against a trusted reference.</p>
+        <a class="ev" href="https://github.com/LiRunGuo/tonetether/blob/main/ltavg/editors.py" rel="noopener">ltavg/editors.py</a>
+      </div>
+      <div class="card" data-rv>
+        <p class="cardlabel">2 &middot; Remove only the tone</p>
+        <p>Only the predicted tone is subtracted, in the five directions that carry it. Legitimate motion stays in the cache.</p>
+        <a class="ev" href="https://github.com/LiRunGuo/tonetether/blob/main/ltavg/editors.py" rel="noopener">ltavg/editors.py</a>
+      </div>
+      <div class="card" data-rv>
+        <p class="cardlabel">3 &middot; Calibrate once</p>
+        <p>The tone readout and the change statistics are fitted once per backbone, on development prompts. No evaluation prompt is used.</p>
+        <a class="ev" href="https://github.com/LiRunGuo/tonetether/blob/main/analysis/calibrate.py" rel="noopener">analysis/calibrate.py</a>
+      </div>
+    </div>
+    <figure class="card fig" data-rv>
+      <img src="media/overview.png" width="1600" height="388" loading="lazy" alt="Overview: the KV cache of a few-step autoregressive video model, the drift estimate, and the tone-only correction that is written back into the cache.">
+      <figcaption class="note">Figure 2. Overview of ToneTether inside the cache of a few-step autoregressive video model.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <header class="sh" data-rv>
+      <p class="eyebrow"><span>02</span>Start</p>
+      <h2 class="sh__h" id="start-h">Reproduce the main table in a few commands.</h2>
+      <p class="sh__lead">The repository contains the engine, the calibration, the evaluation and the analyses. Model weights are downloaded by a script.</p>
+    </header>
+    <div class="bento bento--2">
+      <div class="term" data-rv>
+        <span class="term__k">For you</span>
+        <button type="button" class="tbtn" data-copy="cmd-start" aria-label="Copy the commands">copy</button>
+<pre class="term__body" id="cmd-start"><code>git clone https://github.com/LiRunGuo/tonetether &amp;&amp; cd tonetether
+uv sync
+bash scripts/download_models.sh
+bash scripts/calibrate.sh self_forcing sf
+bash scripts/run_main.sh self_forcing sf 960</code></pre>
+      </div>
+      <div class="term" data-rv>
+        <span class="term__k">For your agent</span>
+        <button type="button" class="tbtn" data-copy="cmd-agent" aria-label="Copy the instruction">copy</button>
+<pre class="term__body" id="cmd-agent"><code>Reproduce the main table of github.com/LiRunGuo/tonetether. Follow README.md, run the commands in order and report each number against the values in results/.</code></pre>
+      </div>
+    </div>
+    <p class="note" data-rv>Hardware: calibration takes about one H100-hour per backbone. The evaluation runs on one GPU per video; the README lists the tested cards. Calibration files are not in the repository; the calibration script writes them.</p>
+  </div>
+</section>
+
+<section class="sec" id="results" aria-labelledby="results-h">
+  <div class="wrap">
+    <header class="sh" data-rv>
+      <p class="eyebrow"><span>03</span>Results</p>
+      <h2 class="sh__h" id="results-h">Less colour drift at the same motion.</h2>
+      <p class="sh__lead">Colour drift &Delta;E between the start and the end of the video (lower is better), 240 s, 128 evaluation prompts, Self-Forcing.</p>
+    </header>
+
+    <div class="stats" data-rv>
+      <div class="stat"><b><span data-v="sf240Pct"></span></b><span>less &Delta;E than TetherCache, Self-Forcing 240 s</span></div>
+      <div class="stat"><b><span data-v="cf240Pct"></span></b><span>less &Delta;E than TetherCache, Causal Forcing 240 s</span></div>
+      <div class="stat"><b data-v="llText"></b><span>&Delta;E on LongLive, 240 s, 32 prompts</span></div>
+    </div>
+
+    <figure class="card" data-rv aria-labelledby="res-cap">
+      <div class="chart" id="chart-sf240" role="img" aria-label="Horizontal bars of colour drift for seven methods on Self-Forcing at 240 s. ToneTether has the lowest value among the methods that keep the motion of TetherCache."></div>
+      <figcaption class="note" id="res-cap">Self-Forcing, 240 s, mean over 128 prompts. Source: <a class="ev" href="https://github.com/LiRunGuo/tonetether/blob/main/results/main_sf_240s.json" rel="noopener">results/main_sf_240s.json</a>. Paired comparison with TetherCache: <a class="ev" href="https://github.com/LiRunGuo/tonetether/blob/main/results/main_sf_240s_vs_tc.json" rel="noopener">results/main_sf_240s_vs_tc.json</a>.</figcaption>
+    </figure>
+
+    <p class="note" data-rv>Paired difference against TetherCache: <span data-v="sf240Text"></span> (95% bootstrap interval). Dynamic degree changes by <span data-v="dynText"></span>; the interval contains zero, so we do not report a loss.</p>
+
+    <details class="disc" data-rv>
+      <summary>All tables</summary>
+      <div id="tables"></div>
+    </details>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="cite" aria-labelledby="cite-h">
+  <div class="wrap">
+    <header class="sh" data-rv>
+      <p class="eyebrow"><span>04</span>Cite</p>
+      <h2 class="sh__h" id="cite-h">If you use ToneTether, please cite the paper.</h2>
+    </header>
+    <div class="term" data-rv>
+      <button type="button" class="tbtn" data-copy="bibtex" aria-label="Copy BibTeX">copy</button>
+<pre class="term__body" id="bibtex"><code id="bibtex-code"></code></pre>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <a href="https://github.com/LiRunGuo/tonetether">GitHub</a> &middot; Apache-2.0 &middot; Data from commit <code data-v="commit"></code>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

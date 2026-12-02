@@ -1,0 +1,8 @@
+This repository contains the following upstream code; the original copyright notices are kept:
+- wan/, utils/, pipeline/, configs/self_forcing_*.yaml, prompts/MovieGenVideoBench*.txt, prompts/vbench/: Self-Forcing (Huang et al., 2025, Apache-2.0), https://github.com/guandeh17/Self-Forcing
+- tethercache/ and its changes in wan/ and pipeline/: TetherCache (Meng et al., 2026), https://github.com/my4f175/TetherCache
+- demo_utils/memory.py: FramePack (lllyasviel), Apache-2.0
+- configs/causal_forcing_dmd_chunkwise.yaml: Causal Forcing (thu-ml), https://github.com/thu-ml/Causal-Forcing
+- configs/rolling_forcing_dmd.yaml: Rolling Forcing (TencentARC), https://github.com/TencentARC/RollingForcing
+- configs/longlive_inference.yaml: LongLive (NVlabs), https://github.com/NVlabs/LongLive (see its repository for the license)
+The code under ltavg/, eval/, analysis/, tests/ and scripts/ is new (ltavg/engine.py generalizes tethercache/patched_attention.py).
