@@ -80,6 +80,8 @@ bash scripts/run_main.sh causal_forcing cf 960
 
 The script generates the main methods, runs `eval.metrics` (image quality, aesthetics, subject consistency, dynamic degree, flow, anchoring), `eval.color_drift` (ΔE, ΔE00) and `eval.novelty`, and aggregates them with paired bootstrap intervals against TetherCache (`eval.aggregate`). `analysis.holm` applies the Holm correction of the main comparison.
 
+The commands, the result files and the expected values for every row are listed in `docs/reproduce.md`. The aggregated results used on the project page are in `results/`.
+
 ## Prompt switches and scripted tone changes (Sec. 2, 5)
 
 ```bash
