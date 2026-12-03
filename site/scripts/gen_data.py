@@ -150,11 +150,15 @@ def main() -> None:
     }
 
     cff = yaml.safe_load((ROOT / "CITATION.cff").read_text(encoding="utf-8"))
-    author = " and ".join(f"{a['given-names']} {a['family-names']}" for a in cff["authors"])
+    names = [f"{a['given-names']} {a['family-names']}" for a in cff["authors"]]
+    bib_authors = " and ".join(f"{a['family-names']}, {a['given-names']}" for a in cff["authors"])
     key = "li2026tonetether"
-    bib = (f"@misc{{{key},\n  title  = {{{cff['title']}}},\n  author = {{Li, Runguo}},\n"
+    bib = (f"@misc{{{key},\n  title  = {{{cff['title']}}},\n  author = {{{bib_authors}}},\n"
            f"  year   = {{{cff['year']}}},\n  note   = {{Manuscript}}\n}}")
-    cite = {"title": cff["title"], "authors": author, "year": cff["year"], "bibtex": bib}
+    cite = {"title": cff["title"], "authors": ", ".join(names), "year": cff["year"], "bibtex": bib,
+            "corresponding": {"name": names[0], "email": cff["authors"][0].get("email", "")},
+            "affiliations": [{"name": a["given-names"] + " " + a["family-names"], "affiliation": a["affiliation"]}
+                             for a in cff["authors"]]}
 
     emit("results.js", "RESULTS", results, "results/*.json", sha)
     emit("facts.js", "FACTS", facts, "results/*.json", sha)

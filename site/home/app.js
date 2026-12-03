@@ -30,6 +30,24 @@
     } catch (err) { b.textContent = 'select and copy'; }
   }));
 
+  // author block from CITE (generated from CITATION.cff; same list and affiliations as the arXiv version)
+  const authorsEl = document.getElementById('authors');
+  if (authorsEl && window.CITE && window.CITE.affiliations) {
+    const units = [];
+    for (const a of window.CITE.affiliations) if (!units.includes(a.affiliation)) units.push(a.affiliation);
+    const sup = (i) => `<sup>${i}</sup>`;
+    const names = window.CITE.affiliations.map((a) => {
+      const i = units.indexOf(a.affiliation) + 1;
+      const star = a.name === window.CITE.corresponding.name ? '<sup>*</sup>' : '';
+      return `<span class="authors__name">${a.name}${sup(i)}${star}</span>`;
+    });
+    const units_html = units.map((u, i) => `<li>${u}</li>`).join('');
+    authorsEl.innerHTML =
+      `<p class="authors__list">${names.join(' ')}</p>` +
+      `<ol class="authors__units" start="1">${units_html}</ol>` +
+      `<p class="authors__corr">* Corresponding author: ${window.CITE.corresponding.email}</p>`;
+  }
+
   // BibTeX from CITE (generated from CITATION.cff)
   if (window.CITE) document.getElementById('bibtex-code').textContent = window.CITE.bibtex;
 

@@ -104,3 +104,11 @@ caption { text-align: left; font-weight: 600; color: var(--ink); padding: .5rem 
   .bar__val { grid-column: 2 / 3; }
   .hero__cta .btn { flex: 1 1 auto; justify-content: center; }
 }
+
+/* author block (hero) */
+.authors { margin-top: 1.25rem; font-size: var(--fs-2); color: var(--mid); }
+.authors__list { color: var(--ink); font-size: var(--fs-3); line-height: 1.7; }
+.authors__name sup { font-size: .72em; margin-left: .05em; }
+.authors__units { margin: .5rem 0 0; padding-left: 1.1rem; line-height: 1.5; }
+.authors__units li::marker { color: var(--soft); }
+.authors__corr { margin-top: .4rem; }

@@ -24,7 +24,13 @@
     "codeRepository": "https://github.com/FlopWise/tonetether", "license": "https://www.apache.org/licenses/LICENSE-2.0",
     "programmingLanguage": "Python" },
   { "@type": "ScholarlyArticle", "headline": "ToneTether: Lowering Drift Without Freezing in Long Autoregressive Video Generation",
-    "author": [{ "@type": "Person", "name": "Runguo Li" }], "datePublished": "2026" }
+    "author": [
+      { "@type": "Person", "name": "Runguo Li", "affiliation": { "@type": "Organization", "name": "University of Illinois Urbana-Champaign" } },
+      { "@type": "Person", "name": "Yusen Wang", "affiliation": { "@type": "Organization", "name": "Henan University" } },
+      { "@type": "Person", "name": "Haotong Luan", "affiliation": { "@type": "Organization", "name": "Shenzhen Technology University" } },
+      { "@type": "Person", "name": "Aizierjiang Aiersilan", "affiliation": { "@type": "Organization", "name": "George Washington University" } },
+      { "@type": "Person", "name": "Dezhen Lu", "affiliation": { "@type": "Organization", "name": "Eberhard-Karls-Universität Tübingen" } },
+      { "@type": "Person", "name": "Hechuan Shen", "affiliation": { "@type": "Organization", "name": "Wuhan University" } } ], "datePublished": "2026" }
 ] }
 </script>
 <link rel="stylesheet" href="tokens.css">
@@ -58,6 +64,7 @@
         <a class="btn btn--acc" id="hero-repo" href="#start">Get the code</a>
         <a class="btn btn--ghost" href="#results">See the results</a>
       </p>
+      <div class="authors" id="authors" data-in style="--d:2"></div>
       <ol class="pillars" data-in style="--d:3">
         <li><b><span data-v="pctLow"></span>&ndash;<span data-v="pctHigh"></span>%</b> less colour drift over TetherCache, on two backbones and two horizons</li>
         <li><b>No loss of motion</b> in dynamic degree, the paired 95% interval contains zero</li>

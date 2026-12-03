@@ -5,7 +5,23 @@ type: software
 authors:
   - family-names: Li
     given-names: Runguo
-    affiliation: "University of Illinois Urbana-Champaign"
+    affiliation: "University of Illinois Urbana-Champaign, US"
+    email: "runguol2@illinois.edu"
+  - family-names: Wang
+    given-names: Yusen
+    affiliation: "Henan University, CN"
+  - family-names: Luan
+    given-names: Haotong
+    affiliation: "Shenzhen Technology University, CN"
+  - family-names: Aiersilan
+    given-names: Aizierjiang
+    affiliation: "George Washington University, US"
+  - family-names: Lu
+    given-names: Dezhen
+    affiliation: "Eberhard-Karls-Universität Tübingen, DE"
+  - family-names: Shen
+    given-names: Hechuan
+    affiliation: "Wuhan University, CN"
 year: 2026
 # arXiv identifier and DOI: to be added when the paper is public
 url: "https://github.com/FlopWise/tonetether"
